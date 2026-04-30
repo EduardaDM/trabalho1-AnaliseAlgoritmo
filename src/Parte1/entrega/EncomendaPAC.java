@@ -1,4 +1,4 @@
-package entrega;
+package Parte1.entrega;
 
 public class EncomendaPAC implements ModalidadeEntrega {
     @Override

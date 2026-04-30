@@ -1,4 +1,4 @@
-package entrega;
+package Parte1.entrega;
 
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;

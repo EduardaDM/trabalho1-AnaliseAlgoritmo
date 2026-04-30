@@ -1,4 +1,4 @@
-package modelo;
+package Parte1.modelo;
 
 public class Produto {
     private String nome;

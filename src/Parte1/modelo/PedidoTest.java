@@ -1,4 +1,4 @@
-package modelo;
+package Parte1.modelo;
 
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;

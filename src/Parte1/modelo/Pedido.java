@@ -1,9 +1,9 @@
-package modelo;
-
-import entrega.ModalidadeEntrega;
+package Parte1.modelo;
 
 import java.util.ArrayList;
 import java.util.List;
+
+import Parte1.entrega.ModalidadeEntrega;
 
 public class Pedido {
     private List<Produto> produtos;

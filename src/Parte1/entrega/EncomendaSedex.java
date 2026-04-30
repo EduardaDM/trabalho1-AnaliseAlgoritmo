@@ -1,4 +1,4 @@
-package entrega;
+package Parte1.entrega;
 
 public class EncomendaSedex implements ModalidadeEntrega {
     private static final double TAXA_BASE_ACIMA_1KG=46.50;

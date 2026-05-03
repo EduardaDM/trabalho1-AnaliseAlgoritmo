@@ -1,34 +1,38 @@
 package Parte2;
 
-import org.junit.jupiter.api.Test;
-import static org.junit.jupiter.api.Assertions.*;
+import org.junit.Test;
+import static org.junit.Assert.*;
 
-class OrdemTest {
+public class OrdemTest {
 
     @Test
-    void deveFazerMatchComTipoOpostoEMesmoValor() {
+    public void deveFazerMatchComTipoOpostoEMesmoValor() {
         // Arrange
         Ordem ordemCompra = new Ordem("Joaquim", TipoOrdem.COMPRA, 24.00);
         Ordem ordemVenda = new Ordem("Mariana", TipoOrdem.VENDA, 24.00);
 
         // Act & Assert
-        assertTrue(ordemCompra.fazMatchCom(ordemVenda));
-        assertTrue(ordemVenda.fazMatchCom(ordemCompra));
+        assertTrue("Deveria fazer match", ordemCompra.fazMatchCom(ordemVenda));
+        assertTrue("Deveria fazer match invertido", ordemVenda.fazMatchCom(ordemCompra));
     }
 
     @Test
-    void naoDeveFazerMatchComMesmoTipo() {
+    public void naoDeveFazerMatchComMesmoTipo() {
+        // Arrange
         Ordem compra1 = new Ordem("Joaquim", TipoOrdem.COMPRA, 24.00);
         Ordem compra2 = new Ordem("Carlos", TipoOrdem.COMPRA, 24.00);
 
-        assertFalse(compra1.fazMatchCom(compra2));
+        // Act & Assert
+        assertFalse("Não deve fazer match entre dois tipos iguais", compra1.fazMatchCom(compra2));
     }
 
     @Test
-    void naoDeveFazerMatchComValoresDiferentes() {
+    public void naoDeveFazerMatchComValoresDiferentes() {
+        // Arrange
         Ordem compra = new Ordem("Joaquim", TipoOrdem.COMPRA, 24.00);
         Ordem venda = new Ordem("Mariana", TipoOrdem.VENDA, 24.50);
 
-        assertFalse(compra.fazMatchCom(venda));
+        // Act & Assert
+        assertFalse("Não deve fazer match com valores diferentes", compra.fazMatchCom(venda));
     }
 }

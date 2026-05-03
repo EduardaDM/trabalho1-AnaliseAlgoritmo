@@ -1,16 +1,14 @@
 package Parte1.entrega;
 
-import static org.junit.jupiter.api.Assertions.*;
-import org.junit.jupiter.api.Test;
+import org.junit.Test;
+import static org.junit.Assert.*;
 
 public class RetiradaLocalTest {
+    
     @Test
-    void freteDeveSerZero() {
-
+    public void freteDeveSerZero() {
         RetiradaLocal retirada = new RetiradaLocal();
-
-        double frete = retirada.calcular(5);
-
-        assertEquals(0.0, frete);
+        double frete = retirada.calcular(5.0);
+        assertEquals(0.0, frete, 0.0);
     }
 }
